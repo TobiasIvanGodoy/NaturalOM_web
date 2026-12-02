@@ -555,7 +555,7 @@ function recargarTabla(atributos, tabla, titulo) {
 
 function fechaOrdenable(fecha) {
     const partes = fecha.split("-");
-    return `${partes[2]}-${partes[1]}-${partes[0]}`;
+    return `${partes[1]}-${partes[2]}-${partes[0]}`;
 }
 
 function mostrar(registro, tabla, titulo, atributos, claveRegistro) {
