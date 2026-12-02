@@ -537,11 +537,15 @@ function recargarTabla(atributos, tabla, titulo) {
 
     const ordenes = {
         productos: (a, b) => a[1].producto.localeCompare(b[1].producto),
-        movimientos: (a, b) => fechaOrdenable(b[1].fecha + b[1].hora)
-            .localeCompare(fechaOrdenable(a[1].fecha + a[1].hora)),
-        gastos: (a, b) => fechaOrdenable(b[1].fecha + b[1].hora)
-            .localeCompare(fechaOrdenable(a[1].fecha + a[1].hora)),
-        distribuidores: (a, b) => a[1].distribuidor.localeCompare(b[1].distribuidor)
+
+        movimientos: (a, b) =>
+            compararFechaHoraDescendente(a[1], b[1]),
+
+        gastos: (a, b) =>
+            compararFechaHoraDescendente(a[1], b[1]),
+
+        distribuidores: (a, b) =>
+            a[1].distribuidor.localeCompare(b[1].distribuidor)
     };
 
     registros.sort(ordenes[titulo]);
@@ -553,9 +557,23 @@ function recargarTabla(atributos, tabla, titulo) {
     mostrarbalance();
 }
 
-function fechaOrdenable(fecha) {
-    const partes = fecha.split("-");
-    return `${partes[1]}-${partes[2]}-${partes[0]}`;
+function compararFechaHoraDescendente(a, b) {
+    const fechaA = parsearFechaRegistro(a.fecha);
+    const fechaB = parsearFechaRegistro(b.fecha);
+
+    if (fechaA && fechaB) {
+        const diferencia = fechaB - fechaA;
+
+        if (diferencia !== 0) {
+            return diferencia;
+        }
+    } else if (fechaA) {
+        return -1;
+    } else if (fechaB) {
+        return 1;
+    }
+
+    return String(b.hora ?? "").localeCompare(String(a.hora ?? ""));
 }
 
 function mostrar(registro, tabla, titulo, atributos, claveRegistro) {
