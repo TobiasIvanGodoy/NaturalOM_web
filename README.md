@@ -95,6 +95,8 @@ Esta funcionalidad permite mantener copias de seguridad independientes del naveg
 
 ambos botones se encuentran en el menú de saldo inicial.
 
+Entre los archivos del proyecto se encuentra "backup_demo.json" que es un archivo generado artifialmente para mostrar el funcionamiento completo a lo largo del tiempo de la aplicación. Se puede descargar para probarlo dentro de la web.
+
 ## Objetivo del desarrollo
 
 El desarrollo de esta versión web representa una continuación de un proyecto anterior y una oportunidad para trabajar con tecnologías web sobre una aplicación con funcionalidades concretas.

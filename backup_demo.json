@@ -1,0 +1,1286 @@
+{
+    "aplicacion": "inventario-gastos",
+    "version": 1,
+    "fechaExportacion": "2026-12-03T12:00:00.000Z",
+    "datos": {
+        "productos": {
+            "Miel pura x 500 g": {
+                "producto": "Miel pura x 500 g",
+                "precio": 8500,
+                "cantidad": 62,
+                "distribuidor": "Apícola del Sur"
+            },
+            "Mielcitas x 100 g": {
+                "producto": "Mielcitas x 100 g",
+                "precio": 1800,
+                "cantidad": 40,
+                "distribuidor": "Dulces del Centro"
+            },
+            "Alfajor Guaymallén": {
+                "producto": "Alfajor Guaymallén",
+                "precio": 900,
+                "cantidad": 47,
+                "distribuidor": "Dulces del Centro"
+            },
+            "Yerba orgánica x 500 g": {
+                "producto": "Yerba orgánica x 500 g",
+                "precio": 4200,
+                "cantidad": 59,
+                "distribuidor": "Almacén Natural"
+            },
+            "Aceite de oliva x 250 cc": {
+                "producto": "Aceite de oliva x 250 cc",
+                "precio": 6900,
+                "cantidad": 61,
+                "distribuidor": "Almacén Natural"
+            },
+            "Mix de semillas x 200 g": {
+                "producto": "Mix de semillas x 200 g",
+                "precio": 2600,
+                "cantidad": 48,
+                "distribuidor": "Almacén Natural"
+            },
+            "Nueces x 100 g": {
+                "producto": "Nueces x 100 g",
+                "precio": 3200,
+                "cantidad": 57,
+                "distribuidor": "Almacén Natural"
+            },
+            "Manzanilla x 50 g": {
+                "producto": "Manzanilla x 50 g",
+                "precio": 2100,
+                "cantidad": 44,
+                "distribuidor": "Herboristería del Parque"
+            }
+        },
+        "movimientos": {
+            "01-09-26_12:55:10": {
+                "fecha": "01-09-26",
+                "hora": "12:55:10",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 2,
+                "monto": 4200
+            },
+            "01-09-26_15:01:11": {
+                "fecha": "01-09-26",
+                "hora": "15:01:11",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 2,
+                "monto": 4200
+            },
+            "01-10-26_11:47:55": {
+                "fecha": "01-10-26",
+                "hora": "11:47:55",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 1,
+                "monto": 2100
+            },
+            "01-10-26_14:48:57": {
+                "fecha": "01-10-26",
+                "hora": "14:48:57",
+                "categoria": "venta",
+                "producto": "Yerba orgánica x 500 g",
+                "cantidad": 1,
+                "monto": 4200
+            },
+            "01-10-26_17:27:53": {
+                "fecha": "01-10-26",
+                "hora": "17:27:53",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 2,
+                "monto": 1800
+            },
+            "01-12-26_09:03:35": {
+                "fecha": "01-12-26",
+                "hora": "09:03:35",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 1,
+                "monto": 2600
+            },
+            "02-07-26_09:43:46": {
+                "fecha": "02-07-26",
+                "hora": "09:43:46",
+                "categoria": "venta",
+                "producto": "Yerba orgánica x 500 g",
+                "cantidad": 3,
+                "monto": 12600
+            },
+            "02-07-26_13:49:41": {
+                "fecha": "02-07-26",
+                "hora": "13:49:41",
+                "categoria": "venta",
+                "producto": "Miel pura x 500 g",
+                "cantidad": 2,
+                "monto": 17000
+            },
+            "02-07-26_15:38:29": {
+                "fecha": "02-07-26",
+                "hora": "15:38:29",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 1,
+                "monto": 900
+            },
+            "03-09-26_10:24:55": {
+                "fecha": "03-09-26",
+                "hora": "10:24:55",
+                "categoria": "venta",
+                "producto": "Nueces x 100 g",
+                "cantidad": 1,
+                "monto": 3200
+            },
+            "03-09-26_19:55:47": {
+                "fecha": "03-09-26",
+                "hora": "19:55:47",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 1,
+                "monto": 2600
+            },
+            "03-10-26_13:28:04": {
+                "fecha": "03-10-26",
+                "hora": "13:28:04",
+                "categoria": "venta",
+                "producto": "Yerba orgánica x 500 g",
+                "cantidad": 1,
+                "monto": 4200
+            },
+            "03-10-26_13:49:49": {
+                "fecha": "03-10-26",
+                "hora": "13:49:49",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 2,
+                "monto": 5200
+            },
+            "03-11-26_09:59:19": {
+                "fecha": "03-11-26",
+                "hora": "09:59:19",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 1,
+                "monto": 2100
+            },
+            "04-06-26_11:47:06": {
+                "fecha": "04-06-26",
+                "hora": "11:47:06",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 1,
+                "monto": 2600
+            },
+            "04-07-26_13:32:48": {
+                "fecha": "04-07-26",
+                "hora": "13:32:48",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 1,
+                "monto": 900
+            },
+            "04-07-26_19:19:53": {
+                "fecha": "04-07-26",
+                "hora": "19:19:53",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 2,
+                "monto": 3600
+            },
+            "05-09-26_12:01:42": {
+                "fecha": "05-09-26",
+                "hora": "12:01:42",
+                "categoria": "venta",
+                "producto": "Nueces x 100 g",
+                "cantidad": 2,
+                "monto": 6400
+            },
+            "05-09-26_16:22:19": {
+                "fecha": "05-09-26",
+                "hora": "16:22:19",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 2,
+                "monto": 3600
+            },
+            "05-11-26_10:37:44": {
+                "fecha": "05-11-26",
+                "hora": "10:37:44",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 1,
+                "monto": 900
+            },
+            "05-11-26_13:54:43": {
+                "fecha": "05-11-26",
+                "hora": "13:54:43",
+                "categoria": "venta",
+                "producto": "Nueces x 100 g",
+                "cantidad": 1,
+                "monto": 3200
+            },
+            "06-06-26_09:05:13": {
+                "fecha": "06-06-26",
+                "hora": "09:05:13",
+                "categoria": "venta",
+                "producto": "Miel pura x 500 g",
+                "cantidad": 1,
+                "monto": 8500
+            },
+            "06-06-26_12:28:37": {
+                "fecha": "06-06-26",
+                "hora": "12:28:37",
+                "categoria": "venta",
+                "producto": "Aceite de oliva x 250 cc",
+                "cantidad": 1,
+                "monto": 6900
+            },
+            "06-06-26_17:12:45": {
+                "fecha": "06-06-26",
+                "hora": "17:12:45",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "06-08-26_12:03:37": {
+                "fecha": "06-08-26",
+                "hora": "12:03:37",
+                "categoria": "venta",
+                "producto": "Yerba orgánica x 500 g",
+                "cantidad": 1,
+                "monto": 4200
+            },
+            "06-08-26_14:03:03": {
+                "fecha": "06-08-26",
+                "hora": "14:03:03",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 1,
+                "monto": 2600
+            },
+            "06-08-26_17:10:03": {
+                "fecha": "06-08-26",
+                "hora": "17:10:03",
+                "categoria": "venta",
+                "producto": "Yerba orgánica x 500 g",
+                "cantidad": 1,
+                "monto": 4200
+            },
+            "06-10-26_17:05:08": {
+                "fecha": "06-10-26",
+                "hora": "17:05:08",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "07-07-26_11:34:49": {
+                "fecha": "07-07-26",
+                "hora": "11:34:49",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "07-07-26_13:15:03": {
+                "fecha": "07-07-26",
+                "hora": "13:15:03",
+                "categoria": "venta",
+                "producto": "Miel pura x 500 g",
+                "cantidad": 2,
+                "monto": 17000
+            },
+            "07-07-26_18:20:31": {
+                "fecha": "07-07-26",
+                "hora": "18:20:31",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 2,
+                "monto": 4200
+            },
+            "07-11-26_09:22:34": {
+                "fecha": "07-11-26",
+                "hora": "09:22:34",
+                "categoria": "venta",
+                "producto": "Nueces x 100 g",
+                "cantidad": 1,
+                "monto": 3200
+            },
+            "08-09-26_13:22:41": {
+                "fecha": "08-09-26",
+                "hora": "13:22:41",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "08-09-26_17:21:01": {
+                "fecha": "08-09-26",
+                "hora": "17:21:01",
+                "categoria": "venta",
+                "producto": "Yerba orgánica x 500 g",
+                "cantidad": 1,
+                "monto": 4200
+            },
+            "08-10-26_09:13:53": {
+                "fecha": "08-10-26",
+                "hora": "09:13:53",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 1,
+                "monto": 900
+            },
+            "08-10-26_10:26:26": {
+                "fecha": "08-10-26",
+                "hora": "10:26:26",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 1,
+                "monto": 2600
+            },
+            "09-06-26_15:21:17": {
+                "fecha": "09-06-26",
+                "hora": "15:21:17",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 1,
+                "monto": 2600
+            },
+            "09-07-26_11:08:42": {
+                "fecha": "09-07-26",
+                "hora": "11:08:42",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 1,
+                "monto": 2100
+            },
+            "09-07-26_13:33:55": {
+                "fecha": "09-07-26",
+                "hora": "13:33:55",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 1,
+                "monto": 900
+            },
+            "09-07-26_16:52:04": {
+                "fecha": "09-07-26",
+                "hora": "16:52:04",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 1,
+                "monto": 2100
+            },
+            "10-09-26_13:02:06": {
+                "fecha": "10-09-26",
+                "hora": "13:02:06",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 3,
+                "monto": 5400
+            },
+            "10-09-26_14:27:38": {
+                "fecha": "10-09-26",
+                "hora": "14:27:38",
+                "categoria": "venta",
+                "producto": "Aceite de oliva x 250 cc",
+                "cantidad": 1,
+                "monto": 6900
+            },
+            "10-10-26_15:54:57": {
+                "fecha": "10-10-26",
+                "hora": "15:54:57",
+                "categoria": "venta",
+                "producto": "Miel pura x 500 g",
+                "cantidad": 1,
+                "monto": 8500
+            },
+            "10-10-26_17:51:38": {
+                "fecha": "10-10-26",
+                "hora": "17:51:38",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 1,
+                "monto": 2100
+            },
+            "10-10-26_18:24:30": {
+                "fecha": "10-10-26",
+                "hora": "18:24:30",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 1,
+                "monto": 2100
+            },
+            "10-11-26_09:54:26": {
+                "fecha": "10-11-26",
+                "hora": "09:54:26",
+                "categoria": "venta",
+                "producto": "Miel pura x 500 g",
+                "cantidad": 1,
+                "monto": 8500
+            },
+            "10-11-26_14:40:57": {
+                "fecha": "10-11-26",
+                "hora": "14:40:57",
+                "categoria": "venta",
+                "producto": "Nueces x 100 g",
+                "cantidad": 1,
+                "monto": 3200
+            },
+            "11-06-26_14:54:22": {
+                "fecha": "11-06-26",
+                "hora": "14:54:22",
+                "categoria": "venta",
+                "producto": "Miel pura x 500 g",
+                "cantidad": 1,
+                "monto": 8500
+            },
+            "11-06-26_16:34:07": {
+                "fecha": "11-06-26",
+                "hora": "16:34:07",
+                "categoria": "venta",
+                "producto": "Aceite de oliva x 250 cc",
+                "cantidad": 2,
+                "monto": 13800
+            },
+            "11-07-26_12:45:19": {
+                "fecha": "11-07-26",
+                "hora": "12:45:19",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 2,
+                "monto": 4200
+            },
+            "11-08-26_12:25:07": {
+                "fecha": "11-08-26",
+                "hora": "12:25:07",
+                "categoria": "venta",
+                "producto": "Miel pura x 500 g",
+                "cantidad": 1,
+                "monto": 8500
+            },
+            "12-11-26_14:54:15": {
+                "fecha": "12-11-26",
+                "hora": "14:54:15",
+                "categoria": "venta",
+                "producto": "Nueces x 100 g",
+                "cantidad": 1,
+                "monto": 3200
+            },
+            "12-11-26_16:29:27": {
+                "fecha": "12-11-26",
+                "hora": "16:29:27",
+                "categoria": "venta",
+                "producto": "Aceite de oliva x 250 cc",
+                "cantidad": 2,
+                "monto": 13800
+            },
+            "12-11-26_17:41:17": {
+                "fecha": "12-11-26",
+                "hora": "17:41:17",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "14-07-26_09:37:35": {
+                "fecha": "14-07-26",
+                "hora": "09:37:35",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "14-07-26_10:45:40": {
+                "fecha": "14-07-26",
+                "hora": "10:45:40",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "14-07-26_17:28:07": {
+                "fecha": "14-07-26",
+                "hora": "17:28:07",
+                "categoria": "venta",
+                "producto": "Aceite de oliva x 250 cc",
+                "cantidad": 1,
+                "monto": 6900
+            },
+            "14-11-26_16:36:39": {
+                "fecha": "14-11-26",
+                "hora": "16:36:39",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "15-08-26_13:13:42": {
+                "fecha": "15-08-26",
+                "hora": "13:13:42",
+                "categoria": "venta",
+                "producto": "Yerba orgánica x 500 g",
+                "cantidad": 1,
+                "monto": 4200
+            },
+            "15-08-26_15:08:42": {
+                "fecha": "15-08-26",
+                "hora": "15:08:42",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 1,
+                "monto": 2600
+            },
+            "15-08-26_15:42:37": {
+                "fecha": "15-08-26",
+                "hora": "15:42:37",
+                "categoria": "venta",
+                "producto": "Aceite de oliva x 250 cc",
+                "cantidad": 1,
+                "monto": 6900
+            },
+            "15-09-26_14:39:20": {
+                "fecha": "15-09-26",
+                "hora": "14:39:20",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 2,
+                "monto": 1800
+            },
+            "15-09-26_15:00:33": {
+                "fecha": "15-09-26",
+                "hora": "15:00:33",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "15-09-26_19:12:23": {
+                "fecha": "15-09-26",
+                "hora": "19:12:23",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 1,
+                "monto": 2100
+            },
+            "15-10-26_14:42:43": {
+                "fecha": "15-10-26",
+                "hora": "14:42:43",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 1,
+                "monto": 900
+            },
+            "15-10-26_16:58:08": {
+                "fecha": "15-10-26",
+                "hora": "16:58:08",
+                "categoria": "venta",
+                "producto": "Nueces x 100 g",
+                "cantidad": 2,
+                "monto": 6400
+            },
+            "16-06-26_10:24:17": {
+                "fecha": "16-06-26",
+                "hora": "10:24:17",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 2,
+                "monto": 4200
+            },
+            "16-06-26_12:49:18": {
+                "fecha": "16-06-26",
+                "hora": "12:49:18",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 1,
+                "monto": 2600
+            },
+            "16-06-26_14:36:12": {
+                "fecha": "16-06-26",
+                "hora": "14:36:12",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 1,
+                "monto": 900
+            },
+            "16-07-26_10:32:15": {
+                "fecha": "16-07-26",
+                "hora": "10:32:15",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 2,
+                "monto": 4200
+            },
+            "17-09-26_13:42:26": {
+                "fecha": "17-09-26",
+                "hora": "13:42:26",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 1,
+                "monto": 2600
+            },
+            "17-11-26_11:31:13": {
+                "fecha": "17-11-26",
+                "hora": "11:31:13",
+                "categoria": "venta",
+                "producto": "Miel pura x 500 g",
+                "cantidad": 2,
+                "monto": 17000
+            },
+            "17-11-26_13:56:38": {
+                "fecha": "17-11-26",
+                "hora": "13:56:38",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 1,
+                "monto": 900
+            },
+            "18-06-26_18:40:10": {
+                "fecha": "18-06-26",
+                "hora": "18:40:10",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 1,
+                "monto": 2100
+            },
+            "18-06-26_19:17:44": {
+                "fecha": "18-06-26",
+                "hora": "19:17:44",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "18-07-26_15:12:06": {
+                "fecha": "18-07-26",
+                "hora": "15:12:06",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "18-07-26_18:36:30": {
+                "fecha": "18-07-26",
+                "hora": "18:36:30",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "18-08-26_10:00:29": {
+                "fecha": "18-08-26",
+                "hora": "10:00:29",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 2,
+                "monto": 1800
+            },
+            "18-08-26_10:04:34": {
+                "fecha": "18-08-26",
+                "hora": "10:04:34",
+                "categoria": "venta",
+                "producto": "Aceite de oliva x 250 cc",
+                "cantidad": 1,
+                "monto": 6900
+            },
+            "19-09-26_13:18:13": {
+                "fecha": "19-09-26",
+                "hora": "13:18:13",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 2,
+                "monto": 1800
+            },
+            "19-09-26_15:42:24": {
+                "fecha": "19-09-26",
+                "hora": "15:42:24",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 1,
+                "monto": 900
+            },
+            "19-09-26_18:36:19": {
+                "fecha": "19-09-26",
+                "hora": "18:36:19",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 2,
+                "monto": 5200
+            },
+            "19-11-26_12:05:15": {
+                "fecha": "19-11-26",
+                "hora": "12:05:15",
+                "categoria": "venta",
+                "producto": "Yerba orgánica x 500 g",
+                "cantidad": 1,
+                "monto": 4200
+            },
+            "19-11-26_12:44:30": {
+                "fecha": "19-11-26",
+                "hora": "12:44:30",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 1,
+                "monto": 2600
+            },
+            "20-06-26_19:44:35": {
+                "fecha": "20-06-26",
+                "hora": "19:44:35",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "20-08-26_10:56:15": {
+                "fecha": "20-08-26",
+                "hora": "10:56:15",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "20-08-26_17:45:19": {
+                "fecha": "20-08-26",
+                "hora": "17:45:19",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 1,
+                "monto": 900
+            },
+            "20-10-26_09:16:24": {
+                "fecha": "20-10-26",
+                "hora": "09:16:24",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "20-10-26_10:41:27": {
+                "fecha": "20-10-26",
+                "hora": "10:41:27",
+                "categoria": "venta",
+                "producto": "Aceite de oliva x 250 cc",
+                "cantidad": 1,
+                "monto": 6900
+            },
+            "21-07-26_09:43:41": {
+                "fecha": "21-07-26",
+                "hora": "09:43:41",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 1,
+                "monto": 900
+            },
+            "21-07-26_15:46:21": {
+                "fecha": "21-07-26",
+                "hora": "15:46:21",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 1,
+                "monto": 2100
+            },
+            "21-11-26_13:14:25": {
+                "fecha": "21-11-26",
+                "hora": "13:14:25",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 1,
+                "monto": 900
+            },
+            "21-11-26_18:23:30": {
+                "fecha": "21-11-26",
+                "hora": "18:23:30",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 1,
+                "monto": 2600
+            },
+            "22-08-26_11:16:07": {
+                "fecha": "22-08-26",
+                "hora": "11:16:07",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 2,
+                "monto": 5200
+            },
+            "22-08-26_11:17:18": {
+                "fecha": "22-08-26",
+                "hora": "11:17:18",
+                "categoria": "venta",
+                "producto": "Nueces x 100 g",
+                "cantidad": 2,
+                "monto": 6400
+            },
+            "22-08-26_17:19:59": {
+                "fecha": "22-08-26",
+                "hora": "17:19:59",
+                "categoria": "venta",
+                "producto": "Yerba orgánica x 500 g",
+                "cantidad": 1,
+                "monto": 4200
+            },
+            "22-09-26_11:42:05": {
+                "fecha": "22-09-26",
+                "hora": "11:42:05",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "22-09-26_16:28:43": {
+                "fecha": "22-09-26",
+                "hora": "16:28:43",
+                "categoria": "venta",
+                "producto": "Aceite de oliva x 250 cc",
+                "cantidad": 1,
+                "monto": 6900
+            },
+            "22-09-26_18:21:05": {
+                "fecha": "22-09-26",
+                "hora": "18:21:05",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 1,
+                "monto": 900
+            },
+            "22-10-26_10:30:01": {
+                "fecha": "22-10-26",
+                "hora": "10:30:01",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 1,
+                "monto": 2100
+            },
+            "22-10-26_15:17:48": {
+                "fecha": "22-10-26",
+                "hora": "15:17:48",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 2,
+                "monto": 1800
+            },
+            "23-06-26_10:13:58": {
+                "fecha": "23-06-26",
+                "hora": "10:13:58",
+                "categoria": "venta",
+                "producto": "Nueces x 100 g",
+                "cantidad": 1,
+                "monto": 3200
+            },
+            "23-06-26_12:52:02": {
+                "fecha": "23-06-26",
+                "hora": "12:52:02",
+                "categoria": "venta",
+                "producto": "Nueces x 100 g",
+                "cantidad": 2,
+                "monto": 6400
+            },
+            "23-07-26_16:08:27": {
+                "fecha": "23-07-26",
+                "hora": "16:08:27",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "24-09-26_12:09:01": {
+                "fecha": "24-09-26",
+                "hora": "12:09:01",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 1,
+                "monto": 2600
+            },
+            "24-10-26_19:04:49": {
+                "fecha": "24-10-26",
+                "hora": "19:04:49",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 1,
+                "monto": 2100
+            },
+            "24-11-26_12:07:46": {
+                "fecha": "24-11-26",
+                "hora": "12:07:46",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 1,
+                "monto": 900
+            },
+            "24-11-26_14:22:44": {
+                "fecha": "24-11-26",
+                "hora": "14:22:44",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 2,
+                "monto": 1800
+            },
+            "25-07-26_16:51:55": {
+                "fecha": "25-07-26",
+                "hora": "16:51:55",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 2,
+                "monto": 3600
+            },
+            "25-07-26_19:34:53": {
+                "fecha": "25-07-26",
+                "hora": "19:34:53",
+                "categoria": "venta",
+                "producto": "Nueces x 100 g",
+                "cantidad": 1,
+                "monto": 3200
+            },
+            "25-08-26_09:05:40": {
+                "fecha": "25-08-26",
+                "hora": "09:05:40",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 2,
+                "monto": 3600
+            },
+            "25-08-26_09:21:49": {
+                "fecha": "25-08-26",
+                "hora": "09:21:49",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 1,
+                "monto": 900
+            },
+            "25-08-26_13:32:31": {
+                "fecha": "25-08-26",
+                "hora": "13:32:31",
+                "categoria": "venta",
+                "producto": "Alfajor Guaymallén",
+                "cantidad": 1,
+                "monto": 900
+            },
+            "26-09-26_15:31:25": {
+                "fecha": "26-09-26",
+                "hora": "15:31:25",
+                "categoria": "venta",
+                "producto": "Aceite de oliva x 250 cc",
+                "cantidad": 1,
+                "monto": 6900
+            },
+            "26-09-26_16:26:56": {
+                "fecha": "26-09-26",
+                "hora": "16:26:56",
+                "categoria": "venta",
+                "producto": "Aceite de oliva x 250 cc",
+                "cantidad": 2,
+                "monto": 13800
+            },
+            "26-11-26_11:12:13": {
+                "fecha": "26-11-26",
+                "hora": "11:12:13",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 3,
+                "monto": 7800
+            },
+            "27-06-26_17:34:16": {
+                "fecha": "27-06-26",
+                "hora": "17:34:16",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "27-06-26_19:29:09": {
+                "fecha": "27-06-26",
+                "hora": "19:29:09",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "27-08-26_11:34:02": {
+                "fecha": "27-08-26",
+                "hora": "11:34:02",
+                "categoria": "venta",
+                "producto": "Miel pura x 500 g",
+                "cantidad": 2,
+                "monto": 17000
+            },
+            "27-08-26_15:35:00": {
+                "fecha": "27-08-26",
+                "hora": "15:35:00",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "28-07-26_11:26:31": {
+                "fecha": "28-07-26",
+                "hora": "11:26:31",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 2,
+                "monto": 4200
+            },
+            "28-11-26_13:14:23": {
+                "fecha": "28-11-26",
+                "hora": "13:14:23",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 2,
+                "monto": 4200
+            },
+            "28-11-26_17:38:18": {
+                "fecha": "28-11-26",
+                "hora": "17:38:18",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 3,
+                "monto": 7800
+            },
+            "29-08-26_09:19:23": {
+                "fecha": "29-08-26",
+                "hora": "09:19:23",
+                "categoria": "venta",
+                "producto": "Yerba orgánica x 500 g",
+                "cantidad": 1,
+                "monto": 4200
+            },
+            "29-08-26_09:57:22": {
+                "fecha": "29-08-26",
+                "hora": "09:57:22",
+                "categoria": "venta",
+                "producto": "Nueces x 100 g",
+                "cantidad": 2,
+                "monto": 6400
+            },
+            "29-08-26_10:22:49": {
+                "fecha": "29-08-26",
+                "hora": "10:22:49",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            },
+            "29-09-26_10:29:08": {
+                "fecha": "29-09-26",
+                "hora": "10:29:08",
+                "categoria": "venta",
+                "producto": "Yerba orgánica x 500 g",
+                "cantidad": 2,
+                "monto": 8400
+            },
+            "29-09-26_10:49:27": {
+                "fecha": "29-09-26",
+                "hora": "10:49:27",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 2,
+                "monto": 5200
+            },
+            "29-09-26_17:29:03": {
+                "fecha": "29-09-26",
+                "hora": "17:29:03",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 2,
+                "monto": 3600
+            },
+            "29-10-26_09:39:09": {
+                "fecha": "29-10-26",
+                "hora": "09:39:09",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 1,
+                "monto": 2100
+            },
+            "30-06-26_10:09:40": {
+                "fecha": "30-06-26",
+                "hora": "10:09:40",
+                "categoria": "venta",
+                "producto": "Yerba orgánica x 500 g",
+                "cantidad": 2,
+                "monto": 8400
+            },
+            "30-06-26_12:08:32": {
+                "fecha": "30-06-26",
+                "hora": "12:08:32",
+                "categoria": "venta",
+                "producto": "Nueces x 100 g",
+                "cantidad": 1,
+                "monto": 3200
+            },
+            "30-07-26_09:24:16": {
+                "fecha": "30-07-26",
+                "hora": "09:24:16",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 1,
+                "monto": 2100
+            },
+            "30-07-26_13:27:44": {
+                "fecha": "30-07-26",
+                "hora": "13:27:44",
+                "categoria": "venta",
+                "producto": "Manzanilla x 50 g",
+                "cantidad": 2,
+                "monto": 4200
+            },
+            "31-10-26_12:29:44": {
+                "fecha": "31-10-26",
+                "hora": "12:29:44",
+                "categoria": "venta",
+                "producto": "Mix de semillas x 200 g",
+                "cantidad": 1,
+                "monto": 2600
+            },
+            "31-10-26_18:38:47": {
+                "fecha": "31-10-26",
+                "hora": "18:38:47",
+                "categoria": "venta",
+                "producto": "Mielcitas x 100 g",
+                "cantidad": 1,
+                "monto": 1800
+            }
+        },
+        "gastos": {
+            "02-12-26_15:07:34": {
+                "fecha": "02-12-26",
+                "hora": "15:07:34",
+                "categoria": "Embalaje e insumos",
+                "monto": -7000
+            },
+            "05-07-26_10:25:31": {
+                "fecha": "05-07-26",
+                "hora": "10:25:31",
+                "categoria": "Embalaje e insumos",
+                "monto": -5900
+            },
+            "05-11-26_13:44:55": {
+                "fecha": "05-11-26",
+                "hora": "13:44:55",
+                "categoria": "Transporte",
+                "monto": -8000
+            },
+            "06-08-26_10:35:48": {
+                "fecha": "06-08-26",
+                "hora": "10:35:48",
+                "categoria": "Servicios",
+                "monto": -18300
+            },
+            "06-10-26_12:11:35": {
+                "fecha": "06-10-26",
+                "hora": "12:11:35",
+                "categoria": "Reposición de mercadería",
+                "monto": -26000
+            },
+            "08-06-26_16:06:55": {
+                "fecha": "08-06-26",
+                "hora": "16:06:55",
+                "categoria": "Transporte",
+                "monto": -7500
+            },
+            "11-11-26_10:43:14": {
+                "fecha": "11-11-26",
+                "hora": "10:43:14",
+                "categoria": "Embalaje e insumos",
+                "monto": -10300
+            },
+            "12-07-26_18:40:43": {
+                "fecha": "12-07-26",
+                "hora": "18:40:43",
+                "categoria": "Servicios",
+                "monto": -13800
+            },
+            "12-10-26_11:00:26": {
+                "fecha": "12-10-26",
+                "hora": "11:00:26",
+                "categoria": "Transporte",
+                "monto": -3900
+            },
+            "13-06-26_18:18:30": {
+                "fecha": "13-06-26",
+                "hora": "18:18:30",
+                "categoria": "Embalaje e insumos",
+                "monto": -4600
+            },
+            "13-08-26_18:38:50": {
+                "fecha": "13-08-26",
+                "hora": "18:38:50",
+                "categoria": "Mantenimiento",
+                "monto": -15600
+            },
+            "13-09-26_13:36:39": {
+                "fecha": "13-09-26",
+                "hora": "13:36:39",
+                "categoria": "Mantenimiento",
+                "monto": -15900
+            },
+            "13-11-26_18:42:51": {
+                "fecha": "13-11-26",
+                "hora": "18:42:51",
+                "categoria": "Servicios",
+                "monto": -18700
+            },
+            "16-09-26_18:47:06": {
+                "fecha": "16-09-26",
+                "hora": "18:47:06",
+                "categoria": "Reposición de mercadería",
+                "monto": -21000
+            },
+            "18-09-26_12:40:13": {
+                "fecha": "18-09-26",
+                "hora": "12:40:13",
+                "categoria": "Transporte",
+                "monto": -8300
+            },
+            "19-07-26_11:09:51": {
+                "fecha": "19-07-26",
+                "hora": "11:09:51",
+                "categoria": "Mantenimiento",
+                "monto": -6300
+            },
+            "22-08-26_12:49:33": {
+                "fecha": "22-08-26",
+                "hora": "12:49:33",
+                "categoria": "Reposición de mercadería",
+                "monto": -49600
+            },
+            "25-10-26_18:30:18": {
+                "fecha": "25-10-26",
+                "hora": "18:30:18",
+                "categoria": "Embalaje e insumos",
+                "monto": -10200
+            },
+            "26-06-26_16:21:11": {
+                "fecha": "26-06-26",
+                "hora": "16:21:11",
+                "categoria": "Servicios",
+                "monto": -24200
+            }
+        },
+        "distribuidores": {
+            "Apícola del Sur": {
+                "distribuidor": "Apícola del Sur",
+                "direccion": "Av. Hipólito Yrigoyen 1250, Adrogué, Buenos Aires",
+                "pagina": "https://github.com/TobiasIvanGodoy"
+            },
+            "Dulces del Centro": {
+                "distribuidor": "Dulces del Centro",
+                "direccion": "Calle San Martín 843, Lomas de Zamora, Buenos Aires",
+                "pagina": "https://github.com/TobiasIvanGodoy"
+            },
+            "Almacén Natural": {
+                "distribuidor": "Almacén Natural",
+                "direccion": "Av. Espora 2160, Burzaco, Buenos Aires",
+                "pagina": "https://github.com/TobiasIvanGodoy"
+            },
+            "Herboristería del Parque": {
+                "distribuidor": "Herboristería del Parque",
+                "direccion": "Calle Alsina 1575, Banfield, Buenos Aires",
+                "pagina": "https://github.com/TobiasIvanGodoy"
+            }
+        },
+        "saldoInicial": 0
+    }
+}
